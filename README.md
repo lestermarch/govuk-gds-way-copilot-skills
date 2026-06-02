@@ -31,7 +31,7 @@ Six skills, named by stack rather than by topic so they trigger precisely:
 
 ## Why "github-" and "azure-" prefixes?
 
-The GDS Way itself is opinionated about *principles* (immutable infra, public-by-default, every-alert-actionable) but its tooling is heavily AWS-shaped because GDS runs on AWS. The wider UK public sector is more mixed — Home Office, NHS, MoD are largely Azure-shaped; almost everyone uses GitHub. These skills:
+The GDS Way itself is opinionated about *principles* (immutable infra, public-by-default, every-alert-actionable) but its tooling is heavily AWS-shaped because GDS runs on AWS. The wider UK public sector is multi-cloud — Azure, AWS and GCP are all in use across different departments and arm's-length bodies, often within the same organisation — and almost everyone uses GitHub. These skills:
 
 - **Keep the GDS Way principles authoritative** — every skill cites the source GDS Way URL and reminds the model to check the page's `last_reviewed_on` date.
 - **Translate the tooling** to Azure equivalents (Front Door + WAF, Bicep, Log Analytics, Key Vault, managed identities) and to GitHub conventions (Actions with OIDC, Dependabot, branch protection, commit-SHA pinning).
